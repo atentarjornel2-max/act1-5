@@ -23,8 +23,12 @@ A digital platform where users can store messages, files, or memories that will 
 ## Activity 3 – Delivery System
 A system designed to manage and track orders from sender to receiver. It helps organize deliveries, monitor status updates in real time, and ensure accurate and timely distribution of items.
 
-## Activity 4 – Enrollment System
-A system for student enrollment and registration.
+## Activity 4 –  Contact Management System 
+  is a student activity output that covers system design concepts. It is divided into four parts:
+System Idea & Recall – defines four UML diagram types and introduces the Contact Management System, a simple app for storing and managing personal/professional contacts with features like add, search, edit, delete, and view.
+UML Diagrams – includes a Use Case Diagram showing user interactions and an Activity Diagram illustrating the step-by-step flow of adding a contact.
+SDLC Application – applies the Software Development Life Cycle phases (Planning, Design, Implementation, Testing) to the proposed system.
+Reflection – the student shares what they learned about UML diagrams and why SDLC planning is important before building a system.
 
-## Activity 5 – Document Management System
-A system for uploading and organizing files and documents.# act1-5
+## Activity 5 – Integration App System
+The Integration App System is a web-based application designed to combine and connect multiple systems or modules into one unified platform. It allows different functions or features to work together smoothly, improving data sharing, communication, and overall system efficiency. The system helps users manage processes in one centralized interface, reducing duplication of work and making operations faster, more organized, and more reliable.
